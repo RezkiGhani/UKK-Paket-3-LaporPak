@@ -1,0 +1,98 @@
+CRITICAL - 2026-02-07 14:55:35 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "siswa/dashboard/dashboard/admin.php"
+[Method: GET, Route: siswa/dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('siswa/dashboard/dashboard/admin.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('siswa/dashboard/dashboard/admin', [], true)
+ 3 APPPATH\Controllers\DashboardSiswa.php(12): view('siswa/dashboard/dashboard/admin')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DashboardSiswa->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DashboardSiswa))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\public\\index.php')
+CRITICAL - 2026-02-07 15:05:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "widget/nav/siswa.css"
+[Method: GET, Route: siswa/dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('widget/nav/siswa.css')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('widget/nav/siswa.css', null, true)
+ 3 APPPATH\Views\siswa\dashboard\dashboard-siswa.php(9): CodeIgniter\View\View->include('widget/nav/siswa.css')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\app\\Views\\siswa\\dashboard\\dashboard-siswa.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('siswa/dashboard/dashboard-siswa', [], true)
+ 7 APPPATH\Controllers\DashboardSiswa.php(12): view('siswa/dashboard/dashboard-siswa')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DashboardSiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DashboardSiswa))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\public\\index.php')
+CRITICAL - 2026-02-07 15:05:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "widget/nav/siswa.css"
+[Method: GET, Route: siswa/dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('widget/nav/siswa.css')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('widget/nav/siswa.css', null, true)
+ 3 APPPATH\Views\siswa\dashboard\dashboard-siswa.php(9): CodeIgniter\View\View->include('widget/nav/siswa.css')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\app\\Views\\siswa\\dashboard\\dashboard-siswa.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('siswa/dashboard/dashboard-siswa', [], true)
+ 7 APPPATH\Controllers\DashboardSiswa.php(12): view('siswa/dashboard/dashboard-siswa')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DashboardSiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DashboardSiswa))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\public\\index.php')
+CRITICAL - 2026-02-07 15:05:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "widget/nav/siswa.css"
+[Method: GET, Route: siswa/dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('widget/nav/siswa.css')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('widget/nav/siswa.css', null, true)
+ 3 APPPATH\Views\siswa\dashboard\dashboard-siswa.php(9): CodeIgniter\View\View->include('widget/nav/siswa.css')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\app\\Views\\siswa\\dashboard\\dashboard-siswa.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('siswa/dashboard/dashboard-siswa', [], true)
+ 7 APPPATH\Controllers\DashboardSiswa.php(12): view('siswa/dashboard/dashboard-siswa')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DashboardSiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DashboardSiswa))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\public\\index.php')
+CRITICAL - 2026-02-07 15:05:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "widget/siswa/nav.php"
+[Method: GET, Route: siswa/dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('widget/siswa/nav.php')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('widget/siswa/nav', null, true)
+ 3 APPPATH\Views\siswa\dashboard\dashboard-siswa.php(9): CodeIgniter\View\View->include('widget/siswa/nav')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\app\\Views\\siswa\\dashboard\\dashboard-siswa.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('siswa/dashboard/dashboard-siswa', [], true)
+ 7 APPPATH\Controllers\DashboardSiswa.php(12): view('siswa/dashboard/dashboard-siswa')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DashboardSiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DashboardSiswa))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\public\\index.php')
+CRITICAL - 2026-02-07 15:05:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "widget/siswa/nav.php"
+[Method: GET, Route: siswa/dashboard]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('widget/siswa/nav.php')
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('widget/siswa/nav', null, true)
+ 3 APPPATH\Views\siswa\dashboard\dashboard-siswa.php(9): CodeIgniter\View\View->include('widget/siswa/nav')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\app\\Views\\siswa\\dashboard\\dashboard-siswa.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 6 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('siswa/dashboard/dashboard-siswa', [], true)
+ 7 APPPATH\Controllers\DashboardSiswa.php(12): view('siswa/dashboard/dashboard-siswa')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DashboardSiswa->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DashboardSiswa))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\projek ukk - paket 3 - Rezki Ghani Rhamadan\\public\\index.php')

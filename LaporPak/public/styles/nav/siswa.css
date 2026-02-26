@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.siswa-nav ul li {
+    list-style: none;
+}
+
+.siswa-nav ul li a {
+    text-decoration: none;
+    color: black;
+    max-width: max-content;
+    position: relative;
+}
+
+body.siswa-nav-open {
+    overflow: hidden;
+}
+
+.siswa-nav {
+    display: flex;
+    background-color: rgba(240, 231, 213, 1);
+    margin: 1.875rem 4.375rem 0 4.375rem;
+    height: 5.625rem;
+    padding: 0 3.125rem;
+    border-radius: 100px;
+    justify-content: flex-start;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1100;
+    gap: 1.2rem;
+}
+
+.nav-brand {
+    flex-shrink: 0;
+    z-index: 2;
+}
+
+.nav-brand p {
+    letter-spacing: -1.5px;
+    font-size: 1.688rem;
+    font-weight: 700;
+    transition: all 500ms ease;
+}
+
+.nav-brand p:hover {
+    cursor: pointer;
+    letter-spacing: 0.1px;
+    transform: rotate(0.5deg);
+}
+
+.nav-toggle {
+    display: none;
+    border: 1px solid rgba(15, 23, 42, 0.26);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.5);
+    color: rgba(33, 40, 38, 1);
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 120ms ease;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+}
+
+.nav-toggle:hover {
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.72);
+    border-color: rgba(15, 23, 42, 0.38);
+    box-shadow: 0 5px 12px rgba(15, 23, 42, 0.14);
+}
+
+.nav-toggle:active {
+    transform: scale(0.97);
+}
+
+.nav-toggle:focus-visible {
+    outline: 2px solid rgba(37, 99, 235, 0.35);
+    outline-offset: 2px;
+}
+
+.nav-panel {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1;
+    min-width: 0;
+}
+
+.nav-menu {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 50px;
+    font-size: 1rem;
+}
+
+.nav-logout {
+    margin-left: auto;
+    flex-shrink: 0;
+    z-index: 2;
+}
+
+.nav-logout button {
+    border: 0.5px solid rgba(0, 0, 0, 0.5);
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    padding: 0.813rem 3.438rem;
+    gap: 10px;
+    background: transparent;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+    isolation: isolate;
+}
+
+.nav-logout button:hover {
+    cursor: pointer;
+}
+
+.siswa-nav ul li a::after {
+    content: "";
+    background-color: white;
+    width: 0%;
+    height: 5px;
+    border-radius: 100px;
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: all 250ms;
+}
+
+.siswa-nav ul li a:hover::after {
+    width: 100%;
+}
+
+.nav-logout button::after {
+    content: "";
+    background: rgb(255, 255, 255);
+    filter: blur(5px);
+    position: absolute;
+    height: 50px;
+    width: 300px;
+    transform: translateY(-250%) translateX(-45%) rotate(-50deg);
+    top: 0;
+    left: 0;
+    transition: transform 500ms;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.nav-logout button:hover::after {
+    transform: translateY(210%) translateX(75%) rotate(-50deg);
+}
+
+.siswa-nav-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.42);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    z-index: 1090;
+}
+
+.container-content {
+    margin: 11.25rem 4.375rem;
+}
+
+@media (max-width: 1200px) {
+    .siswa-nav {
+        margin: 1rem 2rem 0 2rem;
+        padding: 0 1.5rem;
+    }
+
+    .nav-menu ul {
+        gap: 1.5rem;
+    }
+
+    .container-content {
+        margin: 10rem 2rem 2rem;
+    }
+}
+
+@media (max-width: 860px) {
+    .siswa-nav {
+        margin: 0;
+        height: 64px;
+        border-radius: 0;
+        padding: 0 1rem;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    }
+
+    .nav-brand p {
+        font-size: 1.35rem;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        margin-left: auto;
+        z-index: 2;
+    }
+
+    .nav-panel {
+        position: fixed;
+        top: 64px;
+        right: 0;
+        width: min(320px, 85vw);
+        height: calc(100dvh - 64px);
+        max-height: calc(100vh - 64px);
+        background-color: rgba(240, 231, 213, 1);
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 1rem;
+        padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+        transform: translateX(100%);
+        transition: transform 0.25s ease;
+        z-index: 1110;
+        
+        overflow-y: auto;
+    }
+
+    .nav-menu {
+        position: static;
+        left: auto;
+        transform: none;
+    }
+
+    body.siswa-nav-open .nav-panel {
+        transform: translateX(0);
+    }
+
+    body.siswa-nav-open .siswa-nav-backdrop {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.55rem;
+        font-size: 1rem;
+    }
+
+    .nav-menu ul li a {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        padding: 0.75rem 0.8rem;
+        border-radius: 10px;
+        transition: background-color 0.2s ease;
+    }
+
+    .nav-menu ul li a:hover {
+        background-color: rgba(255, 255, 255, 0.55);
+    }
+
+    .nav-menu ul li a::after {
+        display: none;
+    }
+
+    .nav-logout form {
+        width: 100%;
+    }
+
+    .nav-logout {
+        margin-left: 0;
+        margin-top: auto;
+        padding-top: 0.35rem;
+    }
+
+    .nav-logout button {
+        width: 100%;
+        justify-content: center;
+        padding: 0.75rem 1rem;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .container-content {
+        margin: calc(64px + 1rem) 1rem 1.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-panel {
+        width: 100%;
+    }
+
+    .container-content {
+        margin: calc(64px + 0.8rem) 0.75rem 1rem;
+    }
+}
+
+
+

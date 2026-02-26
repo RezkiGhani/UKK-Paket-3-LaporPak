@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container-content {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(240, 231, 213, 1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 2.5rem 3.125rem;
+}
+
+.header-kiri {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    align-items: flex-start;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #ffffff;
+    min-width: 12.5rem;
+    height: 3.125rem;
+    padding: 0 1rem;
+    border-radius: 10px;
+    color: black;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s ease;
+}
+
+.btn-back:hover {
+    background-color: #f8fafc;
+}
+
+.header-kiri p {
+    font-size: 2.188rem;
+    font-weight: 600;
+}
+
+.alert {
+    margin: 0 3.125rem 1rem;
+    padding: 0.75rem 0.9rem;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    line-height: 1.4;
+}
+
+.alert-error {
+    color: #991b1b;
+    background-color: #fee2e2;
+    border: 1px solid #fecaca;
+}
+
+.alert-success {
+    color: #166534;
+    background-color: #dcfce7;
+    border: 1px solid #bbf7d0;
+}
+
+.container-detail {
+    background-color: #ffffff;
+    border-radius: 80px 80px 0 0;
+    padding: 3.5rem 3.125rem;
+}
+
+.c-detail-siswa {
+    display: flex;
+    gap: 2.5rem;
+    align-items: flex-start;
+}
+
+.detail-siswa,
+.detail-admin {
+    margin: 0 1.875rem;
+}
+
+.detail-siswa {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+    flex: 1;
+}
+
+.detail-siswa-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.report-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1.3;
+}
+
+.detail-siswa-id-tanggal {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.report-id,
+.report-date {
+    font-size: 0.98rem;
+}
+
+.detail-siswa-identitas,
+.detail-siswa-laporan {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.detail-row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.label,
+.value {
+    font-size: 1.03rem;
+}
+
+.label {
+    min-width: 190px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.value {
+    flex: 1;
+    color: #1f2937;
+    line-height: 1.55;
+    word-break: break-word;
+}
+
+.detail-deskripsi {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 54rem;
+}
+
+.edit-action-wrap {
+    margin-top: 8px;
+}
+
+.btn-edit-laporan {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(33, 40, 36, 1);
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-edit-laporan:hover {
+    background-color: rgba(33, 40, 36, 0.9);
+}
+
+.detail-siswa-kanan {
+    width: 420px;
+}
+
+.detail-foto {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.foto-box {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 14px;
+    background-color: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto-empty-state {
+    border-style: dashed;
+}
+
+.foto-empty {
+    padding: 1rem;
+    text-align: center;
+}
+
+.foto-empty-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 0.35rem;
+}
+
+.foto-empty-text {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: #6b7280;
+}
+
+.detail-divider {
+    margin: 3.25rem 0;
+    border: none;
+    border-top: 1px dashed #d1d5db;
+}
+
+.detail-admin {
+    padding: 2rem;
+    background-color: #f9fafb;
+    border-radius: 18px;
+    border: 1px solid #edf0f4;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.detail-admin-status {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.last-feedback {
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: #eef2f7;
+    border: 1px solid #d7dee7;
+}
+
+.last-feedback-title {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #111827;
+}
+
+.last-feedback-value {
+    font-size: 0.98rem;
+    line-height: 1.5;
+    color: #1f2937;
+}
+
+.last-feedback-meta {
+    display: inline-block;
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 0.88rem;
+}
+
+.label-status {
+    font-weight: 600;
+    font-size: 1.03rem;
+    color: #111827;
+}
+
+.value-status {
+    font-size: 1rem;
+    color: #1f2937;
+    line-height: 1.55;
+}
+
+.status-time {
+    display: inline-block;
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 0.88rem;
+}
+
+.status-diajukan,
+.status-diproses,
+.status-selesai,
+.status-ditolak {
+    padding: 7px 12px;
+    width: fit-content;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.status-diajukan {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+}
+
+.status-diproses {
+    color: #92400e;
+    background-color: #fef3c7;
+}
+
+.status-selesai {
+    color: #166534;
+    background-color: #dcfce7;
+}
+
+.status-ditolak {
+    color: #991b1b;
+    background-color: #fee2e2;
+}
+
+@media (max-width: 1200px) {
+    .c-detail-siswa {
+        flex-direction: column;
+    }
+
+    .detail-siswa-kanan {
+        width: 100%;
+        margin: 0 1.875rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 1.5rem 1rem;
+    }
+
+    .header-kiri p {
+        font-size: 1.6rem;
+    }
+
+    .alert {
+        margin: 0 1rem 1rem;
+    }
+
+    .container-detail {
+        border-radius: 30px 30px 0 0;
+        padding: 2rem 1rem;
+    }
+
+    .detail-siswa,
+    .detail-admin,
+    .detail-siswa-kanan {
+        margin: 0;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .label {
+        min-width: auto;
+    }
+
+    .foto-box {
+        height: 250px;
+    }
+}

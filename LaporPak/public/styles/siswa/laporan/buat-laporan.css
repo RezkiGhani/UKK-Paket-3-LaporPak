@@ -1,0 +1,172 @@
+
+.container-form {
+    margin-top: 1.2rem;
+}
+header .judul p {
+    margin-top: 8px;
+    color: #6b7280;
+}
+
+.workflow-hint {
+    margin-top: 1.05rem;
+    padding: 0.9rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+}
+
+.workflow-title {
+    font-size: 0.93rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.3rem;
+}
+
+.workflow-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+.buat-laporan {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+.form-row, .form-input-img {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form-kategori {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+.form-kategori-laporan, .form-kategori-lokasi {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.kategori-laporan, .lokasi {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+.input-detail {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    resize: vertical;
+}
+
+.input-detail:focus,
+.kategori-laporan:focus,
+.lokasi:focus,
+.form-input-img input:focus {
+    outline: none;
+    border-color: #9ca3af;
+    box-shadow: 0 0 0 3px rgba(148, 163, 184, 0.15);
+}
+
+span {
+    color: #ff0000;
+}
+.form-img {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.form-display-img {
+    min-width: 260px;
+}
+
+.form-display-img p {
+    margin-bottom: 10px;
+}
+
+.img-box {
+    width: 260px;
+    height: 180px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #f3f4f6;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-empty {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+.form-input-img input {
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+}
+.form-input-img input:hover {
+    cursor: pointer;
+}
+
+.upload-note {
+    font-size: 0.82rem;
+    color: #6b7280;
+}
+
+.btn-submit button {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(33, 40, 36, 1);
+    color: white;
+    font-size: 1rem;
+    margin-top: 30px;
+}
+.btn-submit button:hover {
+    cursor: pointer;
+    background-color: rgba(33, 40, 36, 0.92);
+}
+
+.alert {
+    border-radius: 8px;
+    padding: 10px 12px;
+    line-height: 1.4;
+    font-size: 0.92rem;
+}
+
+.alert-error {
+    color: #b91c1c;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+}
+
+.alert-success {
+    color: #166534;
+    background: #dcfce7;
+    border: 1px solid #bbf7d0;
+}
+
+@media (max-width: 768px) {
+    .form-kategori,
+    .form-img {
+        flex-direction: column;
+    }
+}
